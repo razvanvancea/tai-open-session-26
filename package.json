@@ -1,0 +1,31 @@
+{
+  "name": "tai-open-session-26",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:headed": "npx playwright test --workers=1 --headed",
+    "test": "npx playwright test",
+    "test:smoke": "npx playwright test -g '@smoke'",
+    "format": "npx prettier --write .",
+    "open:html": "npx playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/razvanvancea/tai-open-session-26.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/razvanvancea/tai-open-session-26/issues"
+  },
+  "homepage": "https://github.com/razvanvancea/tai-open-session-26#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3"
+  }
+}
